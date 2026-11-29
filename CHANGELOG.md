@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- Upgrade the SDK, the dependencies and the DNA
+
 ## 1.0.0 - 2026-11-14
 
 ### Changed
@@ -51,6 +57,7 @@
 
 - Drop the lock file of the example, the package lock covers it
 
+
 ## 0.2.1 - 2026-10-24
 
 ### Changed
@@ -101,6 +108,7 @@
 - Add independent constraints on the aud_midi packages
 
 - Add review fixes of ticket 26
+
 
 ## 0.1.1 - 2026-10-12
 
