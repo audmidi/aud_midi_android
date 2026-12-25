@@ -5,6 +5,11 @@
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
+- Raise Android Gradle plugin to 9.1.1, Kotlin 2.4.20
+
+Flutter 3.50 refuses to build with an Android Gradle plugin below 9.1.1
+Flutter warns about Kotlin below 2.4.20
+Build the Java shim with the same plugin version
 
 ## 1.0.0 - 2026-11-14
 
