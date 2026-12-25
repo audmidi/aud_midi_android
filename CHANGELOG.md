@@ -1,10 +1,12 @@
 # Changelog
 
-## Unreleased
+## 1.0.1 - 2026-12-25
 
 ### Changed
 
 - Upgrade the SDK, the dependencies and the DNA
+- Raise Android Gradle plugin to 9.1.1, Kotlin 2.4.20
+- Describe the Android build versions in the blog
 
 ## 1.0.0 - 2026-11-14
 
@@ -57,7 +59,6 @@
 
 - Drop the lock file of the example, the package lock covers it
 
-
 ## 0.2.1 - 2026-10-24
 
 ### Changed
@@ -108,7 +109,6 @@
 - Add independent constraints on the aud_midi packages
 
 - Add review fixes of ticket 26
-
 
 ## 0.1.1 - 2026-10-12
 
